@@ -63,7 +63,7 @@ for size in 16 32 128 256 512; do
   sips -z "$((size*2))" "$((size*2))" Assets/AppIcon.png --out "$base@2x.png" >/dev/null
 done
 iconutil -c icns "$icons" -o "$contents/Resources/Keyloom.icns"
-cp Assets/OpenSans-*.txt "$contents/Resources/"
+cp LICENSE Assets/OpenSans-*.txt "$contents/Resources/"
 sdk=$(xcrun --sdk macosx --show-sdk-version)
 if [[ "${sdk%%.*}" -ge 26 ]]; then
   helper="$contents/MacOS/KeyloomSuggestions"

@@ -34,4 +34,8 @@ The photographed keycaps use a cropped, straightened and projected version of [A
 - Programs launch by absolute path. Shell commands run as your user in the background via `/bin/sh` on Linux or `/bin/zsh` on macOS. AppleScript uses `/usr/bin/osascript` on macOS. Activation requires review of these actions. Only use commands you trust. Commands have a 30-second limit and one active job. Stopping remapping cancels running commands. No interactive terminal is opened.
 - [Test results and developer notes](Docs/Verification.md) explain the tested scope and the platform boundaries.
 
+## License
+
+Keyloom’s original source code is available under the [MIT License](LICENSE). Third-party components and assets retain their own terms. See the [Linux distribution notices](Docs/Linux-notices.txt) and the photo credit above.
+
 The app and tray artwork came from Canva. The bundled Open Sans fonts are by Google Corporation, licensed under Apache 2.0. See [notice](Assets/OpenSans-NOTICE.txt) and [license](Assets/OpenSans-LICENSE.txt).
