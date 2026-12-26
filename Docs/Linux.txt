@@ -1,0 +1,23 @@
+KEYLOOM   0.1.0   |   Linux x86-64
+
+Extract this archive, open the extracted directory in a terminal and run
+
+    ./keyloom
+
+Use a graphical Linux desktop with glibc 2.39 or newer and OpenGL.
+Choose an X11 session for system-wide remapping. Wayland supports editing.
+For optional camera capture, install FFmpeg. JPEG, PNG and WebP files also work.
+
+Select a key, click Map this key and press the matching key. Pick a shortcut
+and save the action, then click Activate layout. Switch to another app to try it.
+New keyboard photos can be added with + Add keyboard.
+
+Revert to standard stops all remapping and keeps your layouts.
+The emergency reset is Ctrl + Alt + Super + Esc.
+
+If your desktop supports the tray icon, closing the editor keeps Keyloom
+running. If there is no tray, minimize to keep using your active layout.
+All attached keyboards use the manually selected layout.
+
+Only assign applications and shell commands you trust. They run with your
+permissions. Scripts and photos are saved locally. Never put secrets in them.
